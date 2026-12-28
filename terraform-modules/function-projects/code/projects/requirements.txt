@@ -1,2 +1,2 @@
-google-cloud-pubsub==2.44.0
+google-cloud-pubsub==2.44.1
 google-cloud-resource-manager==1.19.0
