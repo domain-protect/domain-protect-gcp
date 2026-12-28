@@ -1,6 +1,6 @@
-black==26.10.1
-prospector==1.20.1
-google-cloud-dns==0.37.2
+black==26.12.0
+prospector==1.21.0
+google-cloud-dns==0.37.4
 google-cloud-resource-manager==1.19.0
 dnspython==2.9.2
 requests==2.34.2
